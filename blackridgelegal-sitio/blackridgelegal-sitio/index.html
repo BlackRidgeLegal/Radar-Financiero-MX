@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlackRidge Legal | Firma de abogados en Torreón, Coahuila</title>
+<link rel="canonical" href="https://blackridgelegal.com/">
+<link rel="alternate" hreflang="es-MX" href="https://blackridgelegal.com/">
+<link rel="alternate" hreflang="en" href="https://blackridgelegal.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://blackridgelegal.com/">
+<meta name="claude:search" content="Sitio web de una firma de abogados en Torreón, Coahuila. Presenta la firma, sus 37 especialidades agrupadas por división, su método de trabajo, la corresponsalía para otros despachos, el programa pro bono, la suscripción al boletín semanal, la ubicación de la oficina y los datos de contacto. La portada es un carrusel animado de cinco láminas con el logotipo. Página en blanco, negro y gris con una fotografía de montaña y acentos en rojo naranja.">
+<meta name="description" content="BlackRidge Legal, S.C. Firma de abogados en Torreón, Coahuila: cabildeo y relaciones públicas, corporativo, fiscal, litigio, laboral, sectores regulados, energía y cumplimiento.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Plan: un solo tema. Bandas alternas negro / blanco / gris; el rojo naranja solo marca
+   lo que se puede pulsar y una única banda con la frase de la firma. Columna de 1180px. */
+:root{
+  color-scheme: light;
+  --ink:#141414;        /* negro de la marca, un punto cálido */
+  --coal:#1f1f1e;       /* paneles sobre negro */
+  --paper:#ffffff;
+  --mist:#f1f0ee;       /* gris claro de fondo */
+  --line:#d9d7d3;       /* filetes */
+  --mute:#6b6a67;       /* texto secundario sobre claro */
+  --fog:#b9b7b2;        /* texto secundario sobre negro */
+  --accent:#d8401f;     /* rojo naranja */
+  --accent-deep:#a3121b;
+  --display:"Archivo","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --body:"Public Sans","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --wrap:1180px;
+  --gut:clamp(20px,5vw,56px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,h4,p,ul{margin:0}
+h1,h2,h3{font-family:var(--display);font-stretch:112%;font-weight:800;letter-spacing:-.01em;line-height:1.08;text-wrap:balance}
+ul{padding:0;list-style:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:calc(var(--wrap) + 2*var(--gut));margin:0 auto;padding:0 var(--gut)}
+.eyebrow{font-family:var(--display);font-stretch:112%;font-weight:600;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+section{padding:clamp(64px,9vw,112px) 0}
+.dark{background:var(--ink);color:var(--paper)}
+.grey{background:var(--mist)}
+.h2{font-size:clamp(30px,4.2vw,48px);margin-top:14px;max-width:18ch}
+.sub{margin-top:18px;max-width:60ch;color:var(--mute)}
+.dark .sub{color:var(--fog)}
+
+/* Cabecera */
+header{position:sticky;top:0;z-index:20;background:rgba(20,20,20,.94);backdrop-filter:blur(8px);color:var(--paper);border-bottom:1px solid #2c2c2b}
+.bar{position:relative;display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:72px}
+.bar img{height:46px;width:auto}
+nav ul{display:flex;gap:clamp(14px,2.4vw,34px);flex-wrap:wrap;justify-content:flex-end}
+nav a{font-family:var(--display);font-stretch:112%;font-weight:600;font-size:13px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;padding:8px 0;border-bottom:2px solid transparent}
+nav a:hover{border-color:var(--accent)}
+nav .cta{color:var(--accent)}
+
+/* Portada */
+.hero{position:relative;padding:0;overflow:hidden;background:var(--ink);color:var(--paper)}
+.hero .photo{position:absolute;inset:0 0 0 auto;width:min(62%,980px);height:100%;object-fit:cover;object-position:50% 22%}
+.hero .fade{position:absolute;inset:0;background:linear-gradient(90deg,var(--ink) 0%,var(--ink) 38%,rgba(20,20,20,.72) 55%,rgba(20,20,20,.08) 82%),linear-gradient(0deg,var(--ink) 0%,rgba(20,20,20,0) 26%)}
+.slides{position:relative;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;outline-offset:-4px}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;min-width:0;scroll-snap-align:start;display:flex;align-items:center;min-height:clamp(440px,48vw,620px)}
+.slide .wrap{width:100%;padding-top:clamp(56px,7vw,96px);padding-bottom:clamp(40px,5vw,64px)}
+.hero h1,.hero .h1{font-family:var(--display);font-stretch:112%;font-weight:800;letter-spacing:-.01em;line-height:1.08;text-wrap:balance;font-size:clamp(32px,4.9vw,62px);max-width:16ch;margin-top:20px}
+.hero .lede{margin-top:24px;max-width:46ch;font-size:19px;color:#dedcd8}
+.biglogo{width:min(440px,72vw);height:auto}
+.hero .photo{animation:zoom 26s ease-in-out infinite alternate;transform-origin:60% 30%}
+@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.09)}}
+.slide.on .wrap > *{animation:sube .8s cubic-bezier(.2,.7,.2,1) both}
+.slide.on .wrap > *:nth-child(2){animation-delay:.12s}
+.slide.on .wrap > *:nth-child(3){animation-delay:.24s}
+.slide.on .wrap > *:nth-child(4){animation-delay:.36s}
+@keyframes sube{from{opacity:0;transform:translateY(22px)}}
+.ctrl{position:relative;display:flex;align-items:center;gap:14px;padding-bottom:34px}
+.ctrl button{font:inherit;background:none;border:1px solid #5d5b56;color:var(--paper);min-width:42px;height:42px;padding:0 12px;cursor:pointer}
+.ctrl button:hover{border-color:var(--accent);color:var(--accent)}
+#pausa{font-family:var(--display);font-stretch:112%;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;border:0;color:var(--fog);margin-left:6px}
+.dots{display:flex;gap:8px}
+.dots button{min-width:0;width:34px;height:42px;border:0;padding:0;position:relative}
+.dots button::after{content:"";position:absolute;left:0;right:0;top:20px;height:2px;background:#5d5b56}
+.dots button[aria-current="true"]::after{background:var(--accent);height:3px}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:38px}
+.btn{display:inline-block;font-family:var(--display);font-stretch:112%;font-weight:700;font-size:14px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;padding:16px 26px;border:1px solid var(--accent);background:var(--accent);color:#fff}
+.btn:hover{background:var(--accent-deep);border-color:var(--accent-deep)}
+.btn.ghost{background:transparent;border-color:#77756f;color:var(--paper)}
+.btn.ghost:hover{border-color:var(--paper)}
+.motto{max-width:500px;line-height:2;margin-top:clamp(22px,3vw,34px);font-family:var(--display);font-stretch:112%;font-weight:600;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--fog)}
+
+/* La firma */
+.pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:56px;border-top:1px solid var(--ink)}
+.pillar{padding:26px 26px 0 0}
+.pillar + .pillar{padding-left:26px;border-left:1px solid var(--line)}
+.pillar h3{font-size:21px}
+.pillar p{margin-top:10px;color:var(--mute);font-size:16px}
+.firma-top{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,90px);align-items:end}
+.firma-top p.txt{color:#3a3a38;max-width:52ch}
+.firma-top p.txt + p.txt{margin-top:14px}
+.mv{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,72px);margin-top:64px;padding-top:36px;border-top:1px solid var(--line)}
+.mvt{font-family:var(--display);font-stretch:112%;font-weight:700;font-size:clamp(21px,2.4vw,28px);line-height:1.2;margin-top:12px;max-width:22ch;text-wrap:balance}
+
+/* Servicios */
+.divs{margin-top:48px;border-top:1px solid var(--ink)}
+details.div{border-bottom:1px solid var(--line)}
+summary{display:grid;grid-template-columns:44px 1fr 24px;gap:20px;align-items:center;padding:24px 4px;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary .ic{width:38px;height:38px;color:var(--ink)}
+.dt{display:flex;flex-direction:column;gap:4px;min-width:0}
+.dn{font-family:var(--display);font-stretch:112%;font-weight:800;font-size:clamp(19px,2.1vw,25px);line-height:1.15}
+.da{font-size:15px;color:var(--mute)}
+.chev{width:12px;height:12px;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(45deg);justify-self:center;transition:transform .2s}
+details[open] .chev{transform:rotate(-135deg);border-color:var(--accent)}
+details[open] summary .ic,summary:hover .ic{color:var(--accent)}
+summary:hover .dn{color:var(--accent)}
+.dbody{padding:4px 4px 40px 68px}
+.dlead{font-size:18px;max-width:60ch;margin-bottom:22px}
+.areas{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.area{background:var(--paper);border:1px solid var(--line);padding:22px 22px 24px}
+.area h4{font-family:var(--display);font-stretch:112%;font-weight:700;font-size:17px;line-height:1.25;margin:0 0 12px;padding-bottom:12px;border-bottom:2px solid var(--ink)}
+.area li{font-size:15px;line-height:1.45;color:#3a3a38;padding:5px 0}
+.dnote{margin-top:20px;font-size:14px;color:var(--mute);max-width:70ch}
+
+/* Frase */
+.statement{background:linear-gradient(120deg,var(--accent-deep) 0%,#c8201f 48%,#e2451a 100%);color:#fff}
+.statement .eyebrow{color:#fff;opacity:.85}
+.statement blockquote{margin:18px 0 0;font-family:var(--display);font-stretch:112%;font-weight:800;font-size:clamp(30px,5vw,58px);line-height:1.06;max-width:17ch;text-wrap:balance}
+.statement p.txt{margin-top:24px;max-width:58ch;font-size:18px}
+
+/* Método */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:52px;counter-reset:paso}
+.step{background:var(--coal);padding:28px 24px 30px;border-top:2px solid var(--accent)}
+.step::before{counter-increment:paso;content:counter(paso);font-family:var(--display);font-stretch:112%;font-weight:800;font-size:44px;line-height:1;color:var(--accent);font-variant-numeric:tabular-nums}
+.step h3{font-size:20px;margin-top:18px}
+.step p{margin-top:10px;font-size:15.5px;color:var(--fog)}
+
+/* Contacto */
+.contact{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(28px,5vw,72px);align-items:start;margin-top:48px}
+.map{border:1px solid var(--line);background:var(--mist)}
+.map img{width:100%;height:auto}
+.map figcaption{font-size:12.5px;color:var(--mute);padding:8px 12px;background:var(--paper)}
+figure{margin:0}
+dl{margin:0;display:grid;gap:26px}
+dt{font-family:var(--display);font-stretch:112%;font-weight:600;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+dd{margin:6px 0 0;font-size:19px;line-height:1.45}
+dd a{text-decoration-color:var(--accent);text-underline-offset:4px}
+dd a:hover{color:var(--accent)}
+
+/* Pie */
+footer{background:var(--ink);color:var(--fog);padding:56px 0 40px;font-size:14px}
+.foot{display:grid;grid-template-columns:auto 1fr;gap:clamp(28px,6vw,90px);align-items:start}
+.foot img{height:92px;width:auto}
+.foot p + p,.foot details{margin-top:14px}
+.foot summary{display:inline;padding:0;color:var(--paper);text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:4px;cursor:pointer}
+.foot details p{margin-top:12px;max-width:78ch}
+.credits{margin-top:36px;padding-top:20px;border-top:1px solid #2c2c2b;font-size:12.5px;color:#8b8984;display:flex;gap:8px 28px;flex-wrap:wrap;justify-content:space-between}
+.credits a{color:inherit}
+
+/* Menú móvil */
+.burger{display:none;background:none;border:0;padding:10px;cursor:pointer}
+.burger span{display:block;width:24px;height:2px;background:var(--paper);margin:5px 0}
+
+/* Corresponsalía, pro bono, boletín */
+.areas.tri{margin-top:52px;grid-template-columns:repeat(3,1fr)}
+.como{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--ink);counter-reset:c}
+.como li{padding:22px 22px 0 0;font-size:15.5px;color:var(--mute)}
+.como li + li{padding-left:22px;border-left:1px solid var(--line)}
+.como strong{display:block;color:var(--ink);font-family:var(--display);font-stretch:112%;font-weight:700;font-size:17px;margin-bottom:6px}
+.pillars.three{grid-template-columns:repeat(3,1fr)}
+.pillar a{text-decoration-color:var(--accent);text-underline-offset:3px}
+.news{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,6vw,90px);align-items:start}
+#form-boletin{display:grid;gap:10px;background:var(--coal);padding:clamp(22px,3vw,36px);border-top:2px solid var(--accent)}
+#form-boletin label{font-family:var(--display);font-stretch:112%;font-weight:600;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--fog);margin-top:8px}
+#form-boletin input[type=text],#form-boletin input[type=email]{font:inherit;color:var(--paper);background:var(--ink);border:1px solid #4a4946;padding:13px 14px;width:100%}
+#form-boletin input:focus-visible{outline:2px solid var(--accent);outline-offset:0}
+#form-boletin label.check{display:grid;grid-template-columns:20px 1fr;gap:12px;align-items:start;font-family:var(--body);font-weight:400;font-size:14.5px;letter-spacing:0;text-transform:none;line-height:1.5;color:#dedcd8;margin:10px 0 6px}
+#form-boletin label.check input{width:18px;height:18px;margin:2px 0 0;accent-color:var(--accent)}
+#form-boletin .btn{justify-self:start;cursor:pointer;font-family:var(--display)}
+.formmsg{font-size:14.5px;color:#f0b9a8;min-height:1.5em}
+
+/* Avisos y políticas */
+.legalnav{margin-top:18px}
+.legalnav ul{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:flex-start}
+.legalnav a{font-family:var(--body);font-weight:500;font-size:14.5px;letter-spacing:0;text-transform:none;color:var(--paper);text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:4px;border:0;padding:0}
+.legalnav a:hover{color:var(--accent)}
+dialog.legal{width:min(860px,calc(100% - 24px));max-height:calc(100% - 24px);padding:0;border:0;background:var(--paper);color:var(--ink);overflow:auto}
+dialog.legal:focus-visible{outline:none}
+dialog.legal::backdrop{background:rgba(20,20,20,.78)}
+dialog.legal article{padding:8px clamp(22px,5vw,64px) 56px}
+dialog.legal h2{font-size:clamp(26px,3.6vw,38px);margin-top:12px}
+dialog.legal h3{font-size:18px;margin:30px 0 8px}
+dialog.legal p,dialog.legal li{font-size:16px;line-height:1.6;color:#2b2b29}
+dialog.legal p{margin-top:10px}
+dialog.legal ul{list-style:disc;padding-left:22px;margin-top:8px}
+dialog.legal li{padding:3px 0}
+dialog.legal .upd{color:var(--mute);font-size:14px}
+.lclose{position:sticky;top:0;display:flex;justify-content:flex-end;background:var(--paper);padding:14px 18px 6px;margin:0}
+.lclose button{font-family:var(--display);font-stretch:112%;font-weight:700;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;background:var(--ink);color:var(--paper);border:0;padding:10px 16px;cursor:pointer}
+.lclose button:hover{background:var(--accent)}
+
+@media (max-width:900px){
+  .pillars,.steps{grid-template-columns:1fr 1fr}
+  .pillar:nth-child(3){padding-left:0;border-left:0}
+  .pillar:nth-child(n+3){margin-top:26px}
+  .firma-top,.contact,.foot,.mv{grid-template-columns:1fr}
+  .hero .photo{width:100%;opacity:.5}
+  .hero .fade{background:linear-gradient(0deg,var(--ink) 4%,rgba(20,20,20,.35) 70%)}
+  .areas.tri,.news{grid-template-columns:1fr}
+  .como,.pillars.three{grid-template-columns:1fr 1fr}
+  .como li:nth-child(3){padding-left:0;border-left:0}
+  .como li:nth-child(n+3){margin-top:22px}
+  .pillars.three .pillar:nth-child(3){grid-column:1/-1}
+}
+@media (max-width:1040px){
+  .burger{display:block}
+  header nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--ink);border-bottom:1px solid #2c2c2b;padding:8px var(--gut) 20px}
+  header nav.open{display:block}
+  header nav ul{flex-direction:column;gap:0}
+  header nav a{display:block;padding:14px 0;border-bottom:1px solid #2c2c2b;font-size:14px}
+}
+@media (max-width:560px){
+  .como,.pillars.three{grid-template-columns:1fr}
+  .como li,.como li + li{padding:18px 0 0;border-left:0;margin-top:0}
+  .como li + li{margin-top:18px;border-top:1px solid var(--line)}
+  body{font-size:16px}
+  .pillars,.steps{grid-template-columns:1fr}
+  .pillar,.pillar + .pillar{padding:22px 0 0;border-left:0;margin-top:0}
+  .pillar + .pillar{margin-top:22px;border-top:1px solid var(--line)}
+  summary{grid-template-columns:32px 1fr 18px;gap:14px}
+  summary .ic{width:30px;height:30px}
+  .dbody{padding-left:4px}
+  .bar img{height:38px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.chev{transition:none}.hero .photo,.slide.on .wrap > *{animation:none}}
+
+.radar-list{margin-top:clamp(28px,4vw,48px);border-top:1px solid #d9d7d2}
+.radar-empty{padding:22px 0;color:#6a6a66}
+.radar-item{border-bottom:1px solid #d9d7d2}
+.radar-item summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:170px 1fr 24px;gap:18px;align-items:baseline;padding:20px 0}
+.radar-item summary::-webkit-details-marker{display:none}
+.radar-item summary::after{content:"+";font-family:var(--display);font-size:22px;color:var(--accent);text-align:right}
+.radar-item[open] summary::after{content:"–"}
+.radar-date{font-family:var(--display);font-stretch:112%;font-weight:600;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.radar-title{font-family:var(--display);font-stretch:112%;font-weight:700;font-size:clamp(18px,2vw,22px);line-height:1.25}
+.radar-body{padding:0 42px 26px 188px;max-width:calc(188px + 72ch)}
+.radar-body p{margin-top:12px;color:#3a3a38}
+.radar-body p:first-child{margin-top:0}
+@media(max-width:720px){.radar-item summary{grid-template-columns:1fr 24px}.radar-date{grid-column:1/-1}.radar-body{padding:0 0 22px 0}}
+nav a.lang{border:1px solid #5d5b56;padding:5px 10px;border-radius:2px}
+nav a.lang:hover{border-color:var(--accent)}
+@media (max-width:1040px){header nav a.lang{display:inline-block;margin-top:14px;padding:8px 14px;border:1px solid #5d5b56}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LegalService","name":"BlackRidge Legal, S.C.","url":"https://blackridgelegal.com/","logo":"https://blackridgelegal.com/assets/logo-blanco.png","image":"https://blackridgelegal.com/assets/matterhorn.jpg","telephone":"+528715191000","email":"contacto@blackridgelegal.com","address":{"@type":"PostalAddress","streetAddress":"Calzada Prolongación Colón 29 Norte, Col. Ampliación Los Ángeles","addressLocality":"Torreón","addressRegion":"Coahuila de Zaragoza","postalCode":"27148","addressCountry":"MX"},"areaServed":["Torreón","Saltillo","Monterrey"],"sameAs":["https://www.linkedin.com/company/blackridge-legal/"]}
+</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a href="#inicio" aria-label="BlackRidge Legal, inicio"><img src="assets/logo-blanco.png" alt="BlackRidge Legal"></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+    <nav id="menu" aria-label="Principal">
+      <ul>
+        <li><a href="#quienes-somos">Quiénes somos</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#corresponsalia">Corresponsalía</a></li>
+        <li><a href="#pro-bono">Pro bono</a></li>
+        <li><a href="#radar">Radar</a></li>
+        <li><a href="#boletin">Boletín</a></li>
+        <li><a class="cta" href="#contacto">Contacto</a></li>
+        <li><a class="lang" href="/en/" lang="en" hreflang="en" aria-label="English version">EN</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio" aria-roledescription="carrusel" aria-label="Presentación de la firma">
+  <img class="photo" src="assets/matterhorn.jpg" alt="El monte Matterhorn nevado, en blanco y negro">
+  <div class="fade"></div>
+  <div class="slides" id="slides" tabindex="0">
+    <div class="slide on" aria-label="1 de 5">
+      <div class="wrap">
+        <img class="biglogo" src="assets/logo-blanco.png" alt="BlackRidge Legal">
+        <p class="lede">Asesoría jurídica estratégica para negocios complejos.</p>
+        <p class="motto">Tradición jurídica · Vanguardia tecnológica · Cumplimiento normativo · Resultados</p>
+      </div>
+    </div>
+    <div class="slide" aria-label="2 de 5">
+      <div class="wrap">
+        <p class="eyebrow">Nuestra razón de ser</p>
+        <h1>Prevenir, estructurar y defender los asuntos de quienes toman decisiones.</h1>
+        <p class="lede">Una sola firma, 37 especialidades y una red de abogados asociados para acompañar a empresas, instituciones y familias.</p>
+        <div class="actions"><a class="btn" href="#servicios">Ver nuestros servicios</a></div>
+      </div>
+    </div>
+    <div class="slide" aria-label="3 de 5">
+      <div class="wrap">
+        <p class="eyebrow">Nuestro compromiso</p>
+        <p class="h1">Cada cliente accede a la firma entera, no solo a un abogado.</p>
+        <p class="lede">Cada documento tiene un responsable visible. Cada plazo, una doble revisión. Cada decisión sensible, un comité que la respalda.</p>
+        <div class="actions"><a class="btn" href="#quienes-somos">Conocer la firma</a></div>
+      </div>
+    </div>
+    <div class="slide" aria-label="4 de 5">
+      <div class="wrap">
+        <p class="eyebrow">Cabildeo y relaciones públicas</p>
+        <p class="h1">Interlocución profesional con autoridades e instituciones.</p>
+        <p class="lede">Relaciones gubernamentales, vocería y reputación corporativa: el sello de la firma.</p>
+        <div class="actions"><a class="btn" href="#cabildeo">Conocer el área</a></div>
+      </div>
+    </div>
+    <div class="slide" aria-label="5 de 5">
+      <div class="wrap">
+        <p class="eyebrow">Corresponsalía</p>
+        <p class="h1">Su despacho en Coahuila y La Laguna.</p>
+        <p class="lede">Presencia, conocimiento local y especialidad para firmas nacionales e internacionales con asuntos en la región.</p>
+        <div class="actions"><a class="btn" href="#corresponsalia">Trabajar con nosotros</a></div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap ctrl">
+    <button type="button" id="prev" aria-label="Anterior">←</button>
+    <div class="dots" id="dots"></div>
+    <button type="button" id="next" aria-label="Siguiente">→</button>
+    <button type="button" id="pausa" aria-pressed="false">Pausar</button>
+  </div>
+</section>
+
+<section id="quienes-somos">
+  <div class="wrap">
+    <div class="firma-top">
+      <div>
+        <p class="eyebrow">Quiénes somos</p>
+        <h2 class="h2">La excelencia técnica es nuestro mínimo, no nuestro diferencial.</h2>
+      </div>
+      <div>
+        <p class="txt">BlackRidge Legal, S.C. es una firma mexicana de servicios profesionales jurídicos con sede en Torreón, Coahuila de Zaragoza, que atiende a clientes nacionales y transnacionales.</p>
+        <p class="txt">Articulamos socios y una red nacional e internacional de abogados asociados y corresponsales para movilizar al especialista correcto en cada asunto, con la agilidad de una boutique y la profundidad de una firma global.</p>
+      </div>
+    </div>
+    <div class="pillars">
+      <div class="pillar"><h3>Gobierno corporativo escrito</h3><p>Reglas, responsables y comités definidos para cada decisión sensible.</p></div>
+      <div class="pillar"><h3>Conflictos de interés</h3><p>Política formal, con verificación previa a la apertura de cada asunto.</p></div>
+      <div class="pillar"><h3>Cumplimiento</h3><p>Programa de prevención de lavado de dinero, anticorrupción y protección de datos personales.</p></div>
+      <div class="pillar"><h3>Tecnología</h3><p>Infraestructura con cifrado, autenticación multifactor y uso responsable de inteligencia artificial.</p></div>
+    </div>
+    <div class="mv">
+      <div><p class="eyebrow">Misión</p><p class="mvt">Ser la firma legal más vanguardista e influyente de México.</p></div>
+      <div><p class="eyebrow">Visión</p><p class="mvt">Ser la firma con más clientes premium nacionales y transnacionales.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="metodo">
+  <div class="wrap">
+    <p class="eyebrow">Cómo trabajamos</p>
+    <h2 class="h2">Un mismo método en toda la firma.</h2>
+    <div class="steps">
+      <div class="step"><h3>Diagnóstico</h3><p>Conocemos al cliente, su asunto y sus riesgos antes de aceptar el encargo.</p></div>
+      <div class="step"><h3>Estrategia</h3><p>Definimos alcance, equipo, honorarios y calendario por escrito.</p></div>
+      <div class="step"><h3>Ejecución</h3><p>Los departamentos necesarios intervienen de forma coordinada.</p></div>
+      <div class="step"><h3>Seguimiento</h3><p>Informamos avances y dejamos medidas preventivas en marcha.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="grey" id="servicios">
+  <div class="wrap">
+    <p class="eyebrow">Nuestros servicios</p>
+    <h2 class="h2">37 especialidades, una sola firma.</h2>
+    <p class="sub">Elija una división para ver las especialidades que la integran y los servicios de cada una. Las tres especialidades de corresponsalía tienen su propia sección más abajo.</p>
+    <div class="divs">
+<details class="div" id="cabildeo" open>
+<summary><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-5 9 5H3z"/><path d="M5 9v8M9.5 9v8M14.5 9v8M19 9v8M4 17h16M3 20h18"/></svg><span class="dt"><span class="dn">Cabildeo y relaciones públicas</span><span class="da">Relaciones gubernamentales · Relaciones públicas y reputación</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="dbody"><p class="dlead">Interlocución profesional con autoridades e instituciones: el sello de la firma.</p><div class="areas"><div class="area"><h4>Relaciones gubernamentales</h4><ul><li>Mapeo de autoridades y actores clave</li><li>Gestión institucional ante dependencias federales, estatales y municipales</li><li>Mesas de trabajo y acuerdos con autoridades</li><li>Audiencias y consultas públicas</li></ul></div><div class="area"><h4>Relaciones públicas y reputación</h4><ul><li>Estrategia de comunicación institucional</li><li>Vocería y manejo de crisis</li><li>Vinculación con cámaras, organismos y medios</li><li>Protección de la reputación corporativa</li></ul></div></div><p class="dnote">Gestión ante autoridades con apego a las reglas de transparencia y anticorrupción aplicables.</p></div>
+</details>
+<details class="div" id="corporativo">
+<summary><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4h9v17M14 9h5v12M3 21h18"/><path d="M8 8h3M8 12h3M8 16h3M16 13h1M16 17h1"/></svg><span class="dt"><span class="dn">Corporativo y negocios</span><span class="da">Derecho corporativo · Derecho mercantil · Propiedad intelectual</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="dbody"><div class="areas"><div class="area"><h4>Derecho corporativo</h4><ul><li>Constitución y reestructura de sociedades</li><li>Asambleas, libros y gobierno corporativo</li><li>Fusiones, adquisiciones y auditorías de compra</li><li>Convenios entre socios y protección patrimonial</li><li>Secretaría corporativa permanente</li></ul></div><div class="area"><h4>Derecho mercantil</h4><ul><li>Contratos comerciales nacionales e internacionales</li><li>Recuperación de cartera y títulos de crédito</li><li>Juicios mercantiles orales y ejecutivos</li><li>Concursos mercantiles y reestructura de deuda</li><li>Arbitraje y mediación comercial</li></ul></div><div class="area"><h4>Propiedad intelectual</h4><ul><li>Registro y defensa de marcas y avisos comerciales</li><li>Patentes, diseños y secretos industriales</li><li>Derechos de autor y proyectos culturales</li><li>Licencias, franquicias y transferencia de tecnología</li><li>Litigio por infracciones ante el IMPI</li></ul></div></div></div>
+</details>
+<details class="div" id="fiscal">
+<summary><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3z"/><path d="M9.5 13.5l5-5"/><circle cx="9.7" cy="8.7" r=".9"/><circle cx="14.3" cy="13.3" r=".9"/></svg><span class="dt"><span class="dn">Fiscal y derecho público</span><span class="da">Derecho fiscal · Derecho administrativo · Licitaciones y contratación pública · Amparo y constitucional</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="dbody"><div class="areas"><div class="area"><h4>Derecho fiscal</h4><ul><li>Consultoría y planeación fiscal conforme a la ley</li><li>Defensa ante auditorías y facultades de comprobación</li><li>Recursos de revocación y juicio de nulidad</li><li>Devoluciones, compensaciones y acuerdos conclusivos</li></ul></div><div class="area"><h4>Derecho administrativo</h4><ul><li>Licencias, permisos, concesiones y autorizaciones</li><li>Procedimientos y sanciones administrativas</li><li>Juicio contencioso administrativo federal y local</li><li>Responsabilidades administrativas de servidores públicos</li></ul></div><div class="area"><h4>Licitaciones y contratación pública</h4><ul><li>Revisión de convocatorias y bases</li><li>Integración de propuestas técnicas y económicas</li><li>Acompañamiento hasta el fallo</li><li>Inconformidades y defensa del contrato</li><li>Integridad y cumplimiento del licitante</li></ul></div><div class="area"><h4>Amparo y constitucional</h4><ul><li>Amparo indirecto contra actos de autoridad y leyes</li><li>Amparo directo contra sentencias y laudos</li><li>Suspensión del acto reclamado</li><li>Recursos</li><li>Estrategia constitucional y de derechos humanos</li></ul></div></div></div>
+</details>
+<details class="div" id="litigio">
+<summary><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M8 20h8M5 7h14M5 7l-3 7a3 3 0 006 0L5 7zM19 7l-3 7a3 3 0 006 0l-3-7z"/></svg><span class="dt"><span class="dn">Litigio y patrimonio</span><span class="da">Derecho civil · Derecho familiar · Derecho penal</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="dbody"><div class="areas"><div class="area"><h4>Derecho civil</h4><ul><li>Contratos civiles, arrendamiento y compraventa</li><li>Juicios ordinarios, reivindicatorios y de usucapión</li><li>Responsabilidad civil y daño moral</li><li>Sucesiones testamentarias e intestamentarias</li><li>Regularización y litigio inmobiliario</li></ul></div><div class="area"><h4>Derecho familiar</h4><ul><li>Divorcio y liquidación de la sociedad conyugal</li><li>Alimentos, guarda, custodia y convivencia</li><li>Capitulaciones y convenios patrimoniales</li><li>Adopción, tutela y estado de interdicción</li><li>Planeación patrimonial y sucesoria familiar</li></ul></div><div class="area"><h4>Derecho penal</h4><ul><li>Defensa penal en todas las etapas del proceso</li><li>Asesoría jurídica a víctimas y ofendidos</li><li>Delitos patrimoniales, fiscales y financieros</li><li>Prevención de responsabilidad penal de la empresa</li><li>Soluciones alternas y acuerdos reparatorios</li></ul></div></div></div>
+</details>
+<details class="div" id="laboral">
+<summary><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16a8 8 0 0116 0M2.5 16h19v2.5h-19zM10 8.3V12M14 8.3V12"/></svg><span class="dt"><span class="dn">Laboral, empleo y seguridad social</span><span class="da">Cumplimiento laboral · Asesoría pensionaria · Litigio laboral · Relaciones colectivas</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="dbody"><div class="areas"><div class="area"><h4>Cumplimiento laboral</h4><ul><li>Igualas y auditoría laboral preventiva</li><li>Contratos, reglamentos y REPSE</li><li>Normas de la STPS e inspecciones</li><li>Obligaciones patronales ante IMSS e INFONAVIT</li></ul></div><div class="area"><h4>Asesoría pensionaria</h4><ul><li>Planeación pensionaria y Modalidad 40</li><li>Pensiones IMSS, Ley 73 y Ley 97</li><li>Pensiones ISSSTE, AFORE y portabilidad</li><li>Defensa pensionaria ante las instituciones</li></ul></div><div class="area"><h4>Litigio laboral</h4><ul><li>Conciliación prejudicial</li><li>Juicios orales individuales y colectivos</li><li>Defensa administrativa y amparo laboral</li><li>Derecho burocrático</li></ul></div><div class="area"><h4>Relaciones colectivas</h4><ul><li>Negociación sindical</li><li>Contratos colectivos de trabajo</li><li>Prevención y atención de huelgas</li><li>Reestructuras y terminaciones de personal</li></ul></div></div></div>
+</details>
+<details class="div" id="riesgos">
+<summary><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0118 0H3zM12 3V2M12 12v7a2 2 0 01-4 0"/></svg><span class="dt"><span class="dn">BlackRidge Risk Protection</span><span class="da">Riesgos y protección patrimonial · Fianzas y garantías · Continuidad de negocio · Siniestros y defensa jurídica</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="dbody"><div class="areas"><div class="area"><h4>Riesgos y protección patrimonial</h4><ul><li>Diagnóstico integral de riesgos</li><li>Revisión y auditoría de pólizas y coberturas</li><li>Responsabilidad civil y de consejeros (D&amp;O)</li><li>Persona clave y beneficios a empleados</li></ul></div><div class="area"><h4>Fianzas y garantías</h4><ul><li>Fianzas administrativas, judiciales y de fidelidad</li><li>Garantías para contratación pública</li><li>Revisión de contratos y contragarantías</li><li>Defensa ante reclamaciones de afianzadoras</li></ul></div><div class="area"><h4>Continuidad de negocio</h4><ul><li>Análisis de impacto al negocio</li><li>Planes de continuidad y recuperación</li><li>Gestión de crisis</li><li>Riesgo cibernético y protección de datos</li></ul></div><div class="area"><h4>Siniestros y defensa jurídica</h4><ul><li>Reclamación de siniestros a aseguradoras</li><li>Controversias ante CONDUSEF</li><li>Litigio de seguros y fianzas</li><li>Acompañamiento en ajustes y peritajes</li></ul></div></div><p class="dnote">Servicio de consultoría y defensa jurídica. La contratación de seguros y fianzas se realiza con agentes e instituciones autorizados.</p></div>
+</details>
+<details class="div" id="sectores">
+<summary><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19C5 10 10 5 20 4c0 10-4 15-12 15H5zM5 19l8-8"/></svg><span class="dt"><span class="dn">Sectores regulados</span><span class="da">Médico-sanitario · Ambiental · Agrario · Seguridad privada y armas</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="dbody"><div class="areas"><div class="area"><h4>Médico-sanitario</h4><ul><li>Defensa de médicos y hospitales ante quejas y demandas</li><li>Consentimiento informado y expediente clínico</li><li>Regulación sanitaria y trámites ante COFEPRIS</li><li>Arbitraje médico ante la CONAMED</li><li>Publicidad y establecimientos de salud</li></ul></div><div class="area"><h4>Ambiental</h4><ul><li>Impacto ambiental y autorizaciones</li><li>Inspecciones y sanciones de PROFEPA</li><li>Residuos, agua y emisiones</li><li>Auditoría de cumplimiento ambiental</li><li>Defensa en procedimientos ambientales</li></ul></div><div class="area"><h4>Agrario</h4><ul><li>Ejidos, comunidades y pequeña propiedad</li><li>Contratos sobre tierras ejidales</li><li>Juicios ante tribunales agrarios</li><li>Regularización y dominio pleno</li><li>Ocupación de tierras para proyectos</li></ul></div><div class="area"><h4>Seguridad privada y armas</h4><ul><li>Autorizaciones y registros de empresas de seguridad privada</li><li>Licencias particulares colectivas de portación de armas</li><li>Revalidaciones, altas y bajas de personal y armamento</li><li>Gestión ante las autoridades federales competentes</li></ul></div></div></div>
+</details>
+<details class="div" id="energia">
+<summary><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L5 13.5h6L10 22l9-12.5h-6L13 2z"/></svg><span class="dt"><span class="dn">Energía e hidrocarburos</span><span class="da">Permisos de hidrocarburos · Cumplimiento regulatorio · Proyectos e infraestructura</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="dbody"><div class="areas"><div class="area"><h4>Permisos de hidrocarburos</h4><ul><li>Comercialización, distribución y expendio</li><li>Transporte y almacenamiento de petrolíferos</li><li>Estaciones de servicio y plantas de gas L.P.</li><li>Importación y exportación de petrolíferos</li><li>Modificación, cesión y renovación de permisos</li></ul></div><div class="area"><h4>Cumplimiento regulatorio</h4><ul><li>Obligaciones ante SENER y la autoridad reguladora</li><li>Seguridad industrial y ambiente ante ASEA</li><li>Controles volumétricos y cumplimiento fiscal</li><li>Normas oficiales de calidad y medición</li><li>Visitas de verificación y sanciones</li></ul></div><div class="area"><h4>Proyectos e infraestructura</h4><ul><li>Contratos de suministro, transporte y almacenamiento</li><li>Contratos de obra e infraestructura energética</li><li>Tenencia de la tierra y ocupación superficial</li><li>Evaluación de impacto social</li><li>Defensa administrativa y amparo en energía</li></ul></div></div></div>
+</details>
+<details class="div" id="cumplimiento">
+<summary><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v5c0 5-3.4 8.5-8 10-4.6-1.5-8-5-8-10V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span class="dt"><span class="dn">Gobierno, riesgo y cumplimiento</span><span class="da">Auditoría legal · Cumplimiento y PLD · Formación ejecutiva</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="dbody"><div class="areas"><div class="area"><h4>Auditoría legal</h4><ul><li>Auditoría legal integral de la empresa</li><li>Revisión corporativa, contractual y laboral</li><li>Due diligence para inversión o adquisición</li><li>Matriz de riesgos y plan de regularización</li><li>Seguimiento periódico de hallazgos</li></ul></div><div class="area"><h4>Cumplimiento y PLD</h4><ul><li>Programas de integridad y anticorrupción</li><li>Prevención de lavado de dinero y actividades vulnerables</li><li>Conocimiento del cliente y beneficiario controlador</li><li>Protección de datos personales y avisos de privacidad</li><li>Canal de denuncias e investigaciones internas</li></ul></div><div class="area"><h4>Formación ejecutiva</h4><ul><li>Capacitación jurídica para directivos y consejos</li><li>Talleres de cumplimiento para equipos operativos</li><li>Actualización en reformas legales</li><li>Programas a la medida de la empresa</li><li>Alta especialidad jurídica para abogados</li></ul></div></div></div>
+</details>
+<details class="div" id="complementarios">
+<summary><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11M4 20h16M9 20v-6h6v6"/></svg><span class="dt"><span class="dn">Servicios complementarios</span><span class="da">Inmobiliario y construcción · Mediación y arbitraje · Servicios periciales · Contable y administrativo</span></span><span class="chev" aria-hidden="true"></span></summary>
+<div class="dbody"><div class="areas"><div class="area"><h4>Inmobiliario y construcción</h4><ul><li>Compraventa, fideicomisos y arrendamientos</li><li>Desarrollo urbano y uso de suelo</li><li>Contratos de obra y construcción</li><li>Regularización de inmuebles</li></ul></div><div class="area"><h4>Mediación y arbitraje</h4><ul><li>Mediación y conciliación privada</li><li>Arbitraje comercial</li><li>Cláusulas de solución de controversias</li><li>Convenios y su ejecución</li></ul></div><div class="area"><h4>Servicios periciales</h4><ul><li>Documentos, firmas e identidad</li><li>Contabilidad forense y cuantificación de daños</li><li>Medicina legal y psicología forense</li><li>Ingeniería, topografía e informática forense</li></ul></div><div class="area"><h4>Contable y administrativo</h4><ul><li>Diagnóstico y regularización fiscal</li><li>Trámites y actualización ante el RFC</li><li>Coordinación con contadores asociados</li><li>Soporte administrativo a empresas</li></ul></div></div></div>
+</details>
+    </div>
+  </div>
+</section>
+
+<section class="statement">
+  <div class="wrap">
+    <p class="eyebrow">Nuestra forma de ejercer</p>
+    <blockquote>La mejor defensa se construye antes del conflicto.</blockquote>
+    <p class="txt">Con operaciones reales, bien documentadas y conformes a la ley.</p>
+  </div>
+</section>
+
+
+<section id="corresponsalia">
+  <div class="wrap">
+    <div class="firma-top">
+      <div>
+        <p class="eyebrow">Corresponsalía</p>
+        <h2 class="h2">Su despacho en Coahuila y La Laguna.</h2>
+      </div>
+      <p class="txt">Trabajamos con firmas nacionales e internacionales que tienen asuntos, clientes o proyectos en la región. Su despacho conserva la relación con el cliente; nosotros aportamos presencia, conocimiento local y especialidad.</p>
+    </div>
+    <div class="areas tri">
+<div class="area"><h4>Corresponsalía regional</h4><ul><li>Representación en audiencias y diligencias</li><li>Gestiones ante autoridades, registros y notarías</li><li>Seguimiento de expedientes en Coahuila, La Laguna y estados vecinos</li><li>Debida diligencia local</li></ul></div><div class="area"><h4>Asesoría local en energía</h4><ul><li>Apoyo a firmas nacionales e internacionales con proyectos en la región</li><li>Permisos y gestiones ante autoridades locales</li><li>Tenencia de la tierra y relación con comunidades</li><li>Cumplimiento regulatorio del proyecto</li></ul></div><div class="area"><h4>Red de asociados por especialidad</h4><ul><li>Abogados y peritos asociados por materia</li><li>Un solo responsable por asunto</li><li>Reglas claras de confidencialidad y conflicto de interés</li><li>Referenciación y atención conjunta de asuntos</li></ul></div>
+    </div>
+    <ol class="como">
+      <li><strong>Encargo por escrito.</strong> Alcance, plazos y honorarios definidos antes de iniciar.</li>
+      <li><strong>Verificación previa.</strong> Revisamos conflicto de interés e identificamos al cliente final.</li>
+      <li><strong>Un solo responsable.</strong> Un abogado de la firma responde por el asunto y le reporta.</li>
+      <li><strong>Confidencialidad.</strong> La información se maneja bajo secreto profesional y reglas escritas.</li>
+    </ol>
+    <div class="actions"><a class="btn" href="mailto:contacto@blackridgelegal.com?subject=Corresponsal%C3%ADa">Solicitar corresponsalía</a></div>
+  </div>
+</section>
+
+<section class="grey" id="pro-bono">
+  <div class="wrap">
+    <div class="firma-top">
+      <div>
+        <p class="eyebrow">Pro bono</p>
+        <h2 class="h2">El acceso a la justicia también es parte del oficio.</h2>
+      </div>
+      <p class="txt">BlackRidge Legal atiende sin costo asuntos de personas y organizaciones que no pueden pagar una defensa y cuya causa tiene interés social. Esos asuntos se llevan con el mismo método, los mismos controles y el mismo cuidado que cualquier otro encargo de la firma.</p>
+    </div>
+    <div class="pillars three">
+      <div class="pillar"><h3>A quién atendemos</h3><p>Organizaciones de la sociedad civil sin fines de lucro y personas en situación de vulnerabilidad de la Comarca Lagunera.</p></div>
+      <div class="pillar"><h3>Qué evaluamos</h3><p>El interés social de la causa, la viabilidad jurídica del asunto, la ausencia de conflicto de interés y la capacidad del equipo para atenderlo bien.</p></div>
+      <div class="pillar"><h3>Cómo solicitarlo</h3><p>Escriba a <a href="mailto:contacto@blackridgelegal.com?subject=Pro%20bono">contacto@blackridgelegal.com</a> con el asunto «Pro bono» y una descripción breve del caso. Le responderemos si podemos tomarlo.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="radar">
+  <div class="wrap">
+    <div class="firma-top">
+      <div>
+        <p class="eyebrow">Radar Financiero MX</p>
+        <h2 class="h2">Economía, mercados y agenda jurídica, cada día.</h2>
+      </div>
+      <p class="txt">Análisis diario de Rodrigo Hernández Román para quienes toman decisiones de negocio. Se publica de lunes a viernes. Información de carácter general; no constituye asesoría legal, fiscal ni de inversión.</p>
+    </div>
+    <div id="radar-list" class="radar-list" aria-live="polite"><p class="radar-empty">Las entregas del Radar se publicarán aquí de lunes a viernes.</p></div>
+  </div>
+</section>
+
+<section class="dark" id="boletin">
+  <div class="wrap news">
+    <div>
+      <p class="eyebrow">Boletín semanal</p>
+      <h2 class="h2">Lo que cambió esta semana y cómo le afecta.</h2>
+      <p class="sub">Cada semana, un resumen breve de reformas, criterios de tribunales y avisos regulatorios para quienes dirigen una empresa. Sin costo, y puede darse de baja cuando quiera.</p>
+      <p class="sub" style="margin-top:18px"><strong>Radar Financiero MX:</strong> análisis diario de economía, mercados y agenda jurídica, por Rodrigo Hernández Román.</p>
+      <p class="sub" style="margin-top:8px;font-size:14px;opacity:.75">Información de carácter general; no constituye asesoría legal, fiscal ni de inversión.</p>
+    </div>
+    <form id="form-boletin" name="boletin" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+      <input type="hidden" name="form-name" value="boletin">
+      <p hidden><label>No llenar: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <label for="bol-nombre">Nombre</label>
+      <input id="bol-nombre" name="nombre" type="text" autocomplete="name" required>
+      <label for="bol-correo">Correo electrónico</label>
+      <input id="bol-correo" name="correo" type="email" autocomplete="email" required>
+      <label class="check" for="bol-acepto"><input id="bol-acepto" name="acepto" type="checkbox" required><span>Acepto recibir el boletín de BlackRidge Legal y el tratamiento de mis datos conforme al <a href="#aviso-de-privacidad">aviso de privacidad</a>.</span></label>
+      <button class="btn" type="submit">Suscribirme</button>
+      <p id="bol-msg" class="formmsg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<section id="contacto">
+  <div class="wrap">
+    <p class="eyebrow">Contacto</p>
+    <h2 class="h2">Nuestra oficina en Torreón.</h2>
+    <div class="contact">
+      <figure class="map">
+        <img src="assets/mapa-torreon.jpg" alt="Mapa de Torreón que marca la zona de la oficina sobre Prolongación Colón, entre los bulevares Constitución e Independencia">
+      </figure>
+      <dl>
+        <div><dt>Dirección</dt><dd>Calzada Prolongación Colón 29 Norte<br>Col. Ampliación Los Ángeles, C.P. 27148<br>Torreón, Coahuila de Zaragoza, México</dd></div>
+        <div><dt>Cómo llegar</dt><dd>Sobre la calzada, entre los bulevares Constitución e Independencia.</dd></div>
+        <div><dt>Plazas</dt><dd>Torreón · Saltillo · Monterrey</dd></div>
+        <div><dt>Teléfono</dt><dd><a href="tel:+528715191000">+52 (871) 519 1000</a></dd></div>
+        <div><dt>Correo</dt><dd><a href="mailto:contacto@blackridgelegal.com">contacto@blackridgelegal.com</a></dd></div>
+        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/company/blackridge-legal/">BlackRidge Legal, S.C.</a></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <img src="assets/logo-blanco.png" alt="BlackRidge Legal">
+      <div>
+        <p>© 2026 BlackRidge Legal, S.C. Todos los derechos reservados.</p>
+        <nav class="legalnav" aria-label="Avisos y políticas">
+          <ul>
+            <li><a href="#aviso-de-privacidad">Aviso de Privacidad</a></li>
+            <li><a href="#terminos-de-uso">Términos y Condiciones</a></li>
+            <li><a href="#politica-de-cookies">Política de Cookies</a></li>
+            <li><a href="#integridad-y-anticorrupcion">Integridad y Anticorrupción</a></li>
+            <li><a href="#politica-comercial">Política Comercial</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<dialog class="legal" id="aviso-de-privacidad" aria-labelledby="t-aviso">
+<form method="dialog" class="lclose"><button aria-label="Cerrar">Cerrar ✕</button></form>
+<article>
+<p class="eyebrow">Avisos y políticas</p>
+<h2 id="t-aviso">Aviso de privacidad integral</h2>
+
+<p class="upd">Última actualización: diciembre de 2026</p>
+<p>BlackRidge Legal, S.C. emite este Aviso de Privacidad con fundamento en los artículos 14, 15 y 16 de la Ley Federal de Protección de Datos Personales en Posesión de los Particulares, publicada en el Diario Oficial de la Federación el 20 de marzo de 2025 (en adelante, la Ley). Aplica a todas las áreas de práctica y servicios de la firma, y a las siguientes personas:</p>
+<ul><li>Quienes solicitan información, una consulta, un diagnóstico o una propuesta de servicios.</li><li>Nuestros clientes personas físicas, y los representantes, socios, accionistas, administradores, apoderados, beneficiarios controladores y colaboradores de nuestros clientes personas morales.</li><li>Las personas cuyos datos nos proporciona un cliente, un familiar o un representante, o que constan en el expediente de un asunto, como contrapartes, testigos, beneficiarios y dependientes económicos.</li><li>Los participantes en nuestros programas de formación ejecutiva.</li><li>Las personas con quienes tratamos por cuenta de un cliente, como servidores públicos, peritos, notarios y otros profesionales.</li></ul>
+<p>El tratamiento de los datos de nuestro personal, de candidatos y de proveedores se rige por avisos de privacidad específicos.</p>
+<h3>1. Identidad y domicilio del responsable</h3>
+<p>BlackRidge Legal, S.C., con domicilio en Calzada Prolongación Colón 29 Norte, Colonia Ampliación Los Ángeles, C.P. 27148, Torreón, Coahuila de Zaragoza, México, es responsable del tratamiento de sus datos personales. Los abogados de la firma están sujetos, además, al deber de secreto profesional, y todas las personas que intervienen en el tratamiento guardan confidencialidad, incluso después de concluida su relación con la firma.</p>
+<h3>2. Datos personales que tratamos</h3>
+<p>Tratamos únicamente los datos necesarios para el servicio que usted solicite. Según el área de práctica de que se trate, pueden pertenecer a las siguientes categorías:</p>
+<ul><li><strong>Identificación:</strong> nombre, fecha y lugar de nacimiento, edad, nacionalidad, estado civil, CURP, RFC, identificación oficial, firma autógrafa o electrónica, e imagen.</li><li><strong>Contacto:</strong> domicilio, teléfono, correo electrónico y la cuenta de mensajería o red social por la que nos contacta.</li><li><strong>Representación y societarios:</strong> cargo, facultades y poderes, y calidad de socio, accionista, administrador, apoderado o beneficiario controlador de una persona moral.</li><li><strong>Laborales y de seguridad social:</strong> puesto, contratos, antigüedad, salarios, expediente laboral, número de seguridad social, constancia de semanas cotizadas, historial laboral, fechas de alta y baja, modalidad de aseguramiento, y trámites o resoluciones ante el IMSS, el ISSSTE, el INFONAVIT o su AFORE.</li><li><strong>Patrimoniales o financieros:</strong> ingresos, bienes muebles e inmuebles, cuentas bancarias, créditos, adeudos y garantías; situación y declaraciones fiscales, y comprobantes fiscales; salarios base de cotización, saldos de su cuenta individual y monto de su pensión; pólizas de seguro y de fianza, sumas aseguradas y reclamaciones; y los datos necesarios para facturar y cobrar nuestros honorarios.</li><li><strong>Familiares:</strong> parentesco, régimen patrimonial del matrimonio, actas del registro civil, y la información sobre alimentos, guarda, custodia, convivencias y sucesiones que su asunto requiera.</li><li><strong>Académicos y profesionales:</strong> estudios, cédula profesional, trayectoria y certificaciones.</li><li><strong>Procedimientos y regulatorios:</strong> información contenida en juicios, procedimientos administrativos, medios alternativos de solución de controversias, licitaciones, y permisos, licencias, autorizaciones, concesiones o registros que usted tramite o de los que sea titular.</li><li><strong>Imagen y voz:</strong> las que se generen en videollamadas o en sesiones de formación, cuando se graben, de lo cual le avisaremos antes de iniciar.</li><li><strong>Datos de terceros:</strong> los de contrapartes, testigos, beneficiarios, cónyuge, dependientes económicos, colaboradores o representantes de un cliente, y demás personas relacionadas con el asunto.</li></ul>
+<p><strong>Datos personales sensibles.</strong> No solicitamos datos sensibles de manera ordinaria. Solo los trataremos cuando resulten indispensables para su asunto y después de obtener su consentimiento expreso y por escrito. Según el servicio, pueden ser:</p>
+<ul><li>Estado de salud presente o futuro: expedientes clínicos, dictámenes de invalidez, incapacidades, expedientes de riesgos de trabajo, y la información médica de asuntos de responsabilidad médico-sanitaria, de seguros de gastos médicos, de vida o de accidentes, y de siniestros.</li><li>Los que la normativa exija para trámites de seguridad privada y de licencias de portación de armas de fuego, como exámenes médicos, psicológicos o toxicológicos y datos biométricos del personal.</li><li>Los que consten en las actuaciones de su asunto y puedan revelar origen étnico, creencias, opiniones políticas o preferencia sexual.</li></ul>
+<p><strong>Datos a los que damos el mismo cuidado que a los sensibles.</strong> Aunque la Ley no los enumera expresamente como sensibles, aplicamos las mismas medidas reforzadas y le pedimos consentimiento expreso y por escrito para tratar: los datos sobre investigaciones, procesos o antecedentes penales; la afiliación sindical; los datos biométricos; y los datos de niñas, niños y adolescentes y de personas con capacidad jurídica limitada, que solo tratamos con el consentimiento de quien ejerce la patria potestad, la tutela o la representación legal, y atendiendo a su interés superior.</p>
+<h3>3. Finalidades del tratamiento</h3>
+<p><strong>Finalidades primarias,</strong> necesarias para atenderle en cualquiera de nuestros servicios:</p>
+<ul><li>Responder su solicitud de información y agendar su consulta.</li><li>Identificarle, verificar que no exista conflicto de interés y evaluar la aceptación del asunto.</li><li>Elaborar el diagnóstico, la opinión, las proyecciones y la estrategia de su caso.</li><li>Preparar la propuesta de servicios y, en su caso, el contrato de prestación de servicios profesionales.</li><li>Prestar los servicios contratados, lo que incluye asesorarle, representarle y actuar en su nombre ante tribunales, autoridades, instituciones, registros, notarías, contrapartes y terceros.</li><li>Integrar y conservar su expediente, y mantener comunicación con usted.</li><li>Facturar y cobrar honorarios, y cumplir nuestras obligaciones legales, fiscales y contables.</li><li>Cumplir, cuando resulten aplicables a la firma, las obligaciones de identificación del cliente y de su beneficiario controlador, y de prevención de operaciones con recursos de procedencia ilícita.</li><li>Atender requerimientos de autoridad competente, y ejercer o defender los derechos de la firma.</li></ul>
+<p><strong>Finalidades primarias propias de cada área de práctica:</strong></p>
+<ul><li><strong>Relaciones gubernamentales y relaciones públicas:</strong> preparar y dar seguimiento a reuniones, comunicaciones y gestiones ante autoridades, medios e interlocutores, por cuenta del cliente.</li><li><strong>Corporativo, mercantil, inmobiliario y propiedad intelectual:</strong> elaborar y revisar actas, contratos, poderes y registros; realizar auditorías legales, y gestionar inscripciones y trámites.</li><li><strong>Fiscal, contable y administrativo:</strong> analizar su situación fiscal, preparar consultas, medios de defensa y trámites, y prestar servicios contables y administrativos.</li><li><strong>Administrativo, licitaciones y contratación pública, y sectores regulados (energía e hidrocarburos, ambiental, agrario, médico-sanitario, seguridad privada y armas):</strong> integrar propuestas y expedientes, y tramitar permisos, licencias, autorizaciones, concesiones y registros ante las autoridades competentes.</li><li><strong>Litigio (amparo, civil, familiar, penal), mediación y arbitraje:</strong> preparar y presentar demandas, denuncias, querellas, contestaciones, pruebas y recursos, y dar seguimiento a los procedimientos.</li><li><strong>Laboral, empleo y seguridad social:</strong> asesorar en cumplimiento laboral, atender conciliaciones y juicios, apoyar en relaciones colectivas, y elaborar diagnósticos y trámites pensionarios.</li><li><strong>BlackRidge Risk Protection:</strong> analizar riesgos, revisar pólizas de seguro y de fianza, apoyar en planes de continuidad de negocio, y asesorar o defender en reclamaciones y siniestros.</li><li><strong>Auditoría legal, cumplimiento y prevención de lavado de dinero:</strong> realizar revisiones y debidas diligencias, y diseñar políticas y controles para el cliente.</li><li><strong>Servicios periciales:</strong> elaborar, coordinar y presentar dictámenes.</li><li><strong>Formación ejecutiva:</strong> inscribirle, administrar su participación, y emitir constancias.</li><li><strong>Corresponsalía, asesoría local y red de abogados asociados:</strong> coordinar la atención de su asunto con el profesional que corresponda por materia o por plaza.</li></ul>
+<p><strong>Finalidades secundarias,</strong> que no son necesarias y requieren su consentimiento:</p>
+<ul><li>Enviarle actualizaciones normativas, boletines e invitaciones a eventos y programas de formación de la firma.</li><li>Realizar encuestas de calidad del servicio.</li></ul>
+<p>Si no desea que sus datos se usen para las finalidades secundarias, puede indicarlo en cualquier momento al correo privacidad@blackridgelegal.com. Su negativa no afecta los servicios que solicite o tenga contratados. No utilizamos sus datos ni su caso con fines publicitarios sin su autorización expresa. Si pretendiéramos tratar sus datos para una finalidad distinta de las aquí descritas, le pediremos antes su consentimiento.</p>
+<h3>4. Consentimiento</h3>
+<p>Si usted no manifiesta oposición después de recibir este Aviso, se entenderá que consiente el tratamiento de sus datos para las finalidades primarias. El tratamiento de sus datos patrimoniales o financieros requiere su consentimiento expreso, que usted otorga al confirmar por escrito o por correo electrónico que desea el servicio, al firmar el acuse de este Aviso o al firmar el contrato. El tratamiento de datos sensibles requiere su consentimiento expreso y por escrito, con firma autógrafa, firma electrónica u otro mecanismo de autenticación.</p>
+<p>Conforme al artículo 9 de la Ley, no se requiere el consentimiento en los casos que ahí se prevén, entre ellos cuando una disposición jurídica así lo disponga, cuando los datos figuren en fuentes de acceso público, cuando se requieran para ejercer un derecho o cumplir obligaciones derivadas de una relación jurídica entre usted y la firma, o cuando exista una orden judicial o un mandato fundado y motivado de autoridad competente.</p>
+<p>Usted puede revocar su consentimiento en cualquier momento, sin efectos retroactivos, mediante el procedimiento del numeral 7. La revocación puede impedir que continuemos prestando el servicio.</p>
+<h3>5. Datos de terceros y datos no obtenidos directamente del titular</h3>
+<p>Quien nos entrega datos de otra persona, por ejemplo de un familiar, de un socio, de un colaborador o de un beneficiario, manifiesta que cuenta con su autorización o con fundamento legal para hacerlo. Daremos a conocer este Aviso a la persona titular en el primer contacto directo que tengamos con ella, y la consulta y la contratación se realizarán con la persona titular o con quien acredite representarla.</p>
+<p>Los datos de contrapartes, testigos y demás personas relacionadas con un asunto los obtenemos de nuestro cliente, de las actuaciones del procedimiento o de fuentes de acceso público, y los tratamos exclusivamente para el ejercicio o la defensa de derechos en ese asunto, bajo secreto profesional. Este Aviso está a disposición de esas personas en los medios de contacto del numeral 13.</p>
+<h3>6. Transferencias y encargados</h3>
+<p><strong>Transferencias que no requieren su consentimiento.</strong> Para atender su asunto podemos compartir sus datos, conforme al artículo 36 de la Ley, con:</p>
+<ul><li>Juzgados, tribunales, fiscalías, centros de conciliación, de mediación y de arbitraje, y las autoridades e instituciones ante las que deba tramitarse o defenderse su asunto. Según el servicio, pueden ser autoridades fiscales, de seguridad social (IMSS, ISSSTE, INFONAVIT, CONSAR o su AFORE), laborales, administrativas, sanitarias, ambientales, agrarias, energéticas, de seguridad pública y de defensa, registros públicos y entes públicos convocantes o contratantes.</li><li>Notarios, corredores públicos, peritos, traductores y otros profesionales cuya intervención sea necesaria para su asunto.</li><li>La contraparte y sus abogados, en la medida necesaria para el procedimiento, la negociación o la celebración de un acto en el que usted sea parte.</li><li>Instituciones de seguros y de fianzas, ajustadores e instituciones financieras, cuando sea necesario para un contrato celebrado en su interés o para tramitar una reclamación que usted nos encargue.</li><li>Autoridades competentes, cuando una ley o un mandato fundado y motivado lo exija.</li></ul>
+<p><strong>Transferencias que requieren su consentimiento.</strong> Solo si usted lo acepta en el acuse de este Aviso o por otro medio escrito, compartiremos sus datos con:</p>
+<ul><li>Abogados asociados o firmas de nuestra red, cuando le propongamos que alguno de ellos atienda directamente su asunto por su especialidad o por su plaza, y asuma frente a usted la responsabilidad del servicio.</li><li>Instituciones de seguros o de fianzas y agentes autorizados, cuando usted nos pida apoyo para solicitar cotizaciones o propuestas de cobertura.</li></ul>
+<p>El tercero que reciba sus datos conocerá este Aviso y las finalidades a las que usted sujetó su tratamiento, y asumirá las mismas obligaciones que corresponden a la firma.</p>
+<p><strong>Encargados.</strong> Los abogados corresponsales que actúan por cuenta de la firma, el contador y los proveedores de servicios administrativos y tecnológicos (correo electrónico, almacenamiento, gestión de expedientes y videoconferencia) tratan datos por cuenta nuestra, únicamente conforme a nuestras instrucciones y bajo un deber de confidencialidad. Algunos proveedores tecnológicos pueden alojar información en servidores ubicados fuera de México.</p>
+<p>No vendemos ni cedemos sus datos. Cualquier otra transferencia que requiera su consentimiento se la solicitaremos antes de efectuarla.</p>
+<h3>7. Derechos de acceso, rectificación, cancelación y oposición (ARCO)</h3>
+<p>Usted o su representante pueden ejercer en cualquier momento sus derechos ARCO, o revocar su consentimiento, mediante solicitud enviada a privacidad@blackridgelegal.com o entregada en nuestro domicilio. La solicitud debe contener:</p>
+<ul><li>Su nombre y un medio para recibir notificaciones.</li><li>Los documentos que acrediten su identidad o, en su caso, la de su representante y su representación.</li><li>La descripción clara de los datos sobre los que desea ejercer su derecho, salvo que se trate del derecho de acceso.</li><li>El derecho que desea ejercer o lo que solicita.</li><li>Cualquier elemento que facilite localizar sus datos. Para una rectificación, indique el cambio solicitado y acompañe el documento que lo sustente.</li></ul>
+<p>Le comunicaremos nuestra determinación en un plazo máximo de veinte días hábiles contados desde que recibamos su solicitud y, si procede, la haremos efectiva dentro de los quince días hábiles siguientes. Estos plazos pueden ampliarse una sola vez por un periodo igual cuando las circunstancias lo justifiquen. El ejercicio de estos derechos es gratuito, salvo los costos de reproducción, copias o envío que la Ley permite.</p>
+<p>Podremos negar total o parcialmente la solicitud en los supuestos del artículo 33 de la Ley, por ejemplo cuando se lesionen derechos de un tercero o exista un impedimento legal o una resolución de autoridad, como ocurre con la información protegida por el secreto profesional o que forma parte de un procedimiento en trámite. En todo caso le informaremos el motivo. La cancelación da lugar a un periodo de bloqueo, durante el cual conservamos los datos solo para atender posibles responsabilidades, y después los suprimimos.</p>
+<h3>8. Opciones para limitar el uso o divulgación de sus datos</h3>
+<p>Puede solicitar al correo privacidad@blackridgelegal.com que limitemos el uso o la divulgación de sus datos. Lo registraremos en nuestro listado de exclusión y dejaremos de contactarle para las finalidades que nos indique.</p>
+<h3>9. Conservación y medidas de seguridad</h3>
+<p>Si usted no contrata nuestros servicios, conservaremos sus datos hasta por doce meses a partir del último contacto y después los eliminaremos. Si contrata, los conservaremos durante la relación profesional y por cinco años posteriores a su conclusión, o por el plazo mayor que exijan las disposiciones fiscales, procesales, de prevención de operaciones con recursos de procedencia ilícita u otras aplicables. Limitamos al mínimo indispensable el periodo de tratamiento de los datos sensibles.</p>
+<p>Aplicamos medidas de seguridad administrativas, técnicas y físicas para proteger sus datos contra daño, pérdida, alteración, destrucción o uso, acceso o tratamiento no autorizado. Si ocurriera una vulneración de seguridad que afecte de forma significativa sus derechos patrimoniales o morales, se lo informaremos de inmediato para que pueda tomar las medidas que correspondan.</p>
+<h3>10. Redes sociales y medios electrónicos</h3>
+<p>Si nos contacta por redes sociales o servicios de mensajería, sus mensajes también quedan sujetos a las políticas de privacidad de esas plataformas, que son ajenas a la firma. Le recomendamos no enviar por esos medios identificaciones, estados de cuenta, expedientes médicos ni otros documentos confidenciales; le indicaremos un medio adecuado para compartirlos.</p>
+<h3>11. Cambios a este Aviso</h3>
+<p>Podemos actualizar este Aviso por cambios legales o en nuestros servicios. Le comunicaremos los cambios al correo electrónico que nos haya proporcionado, y la versión vigente estará siempre disponible en este sitio web, a solicitud en privacidad@blackridgelegal.com y en nuestras oficinas.</p>
+<h3>12. Autoridad</h3>
+<p>Si considera que su derecho a la protección de datos personales ha sido vulnerado, puede acudir a la Secretaría Anticorrupción y Buen Gobierno, que es la autoridad competente conforme a la Ley.</p>
+<h3>13. Contacto</h3>
+<p>Departamento de Datos Personales de BlackRidge Legal, S.C.:</p>
+<ul><li>Correo electrónico: privacidad@blackridgelegal.com</li><li>Teléfono &amp; WhatsApp: (871) 519 1000</li><li>Domicilio: Calzada Prolongación Colón 29 Norte, Colonia Ampliación Los Ángeles, C.P. 27148, Torreón, Coahuila de Zaragoza, México</li><li>Horario: lunes a viernes, de 9:00 a 18:00 horas</li></ul>
+
+</article>
+</dialog>
+
+<dialog class="legal" id="terminos-de-uso" aria-labelledby="t-terminos">
+<form method="dialog" class="lclose"><button aria-label="Cerrar">Cerrar ✕</button></form>
+<article>
+<p class="eyebrow">Avisos y políticas</p>
+<h2 id="t-terminos">Términos y condiciones de uso</h2>
+<p class="upd">Última actualización: diciembre de 2026</p>
+<h3>1. Alcance y aceptación</h3>
+<p>Estos términos regulan el uso del sitio web de BlackRidge Legal, S.C. (la firma). El acceso al sitio es gratuito. Al navegar en él, usted acepta estos términos; si no está de acuerdo, le pedimos no utilizarlo.</p>
+<h3>2. Contenido informativo</h3>
+<p>El sitio describe a la firma y sus servicios con fines informativos. Su contenido no sustituye la opinión de un abogado sobre un caso concreto, y consultarlo o escribirnos no crea por sí mismo una relación profesional entre usted y la firma. Esa relación inicia cuando ambas partes aceptan por escrito el encargo, en los términos de nuestra política comercial.</p>
+<h3>3. Comunicaciones</h3>
+<p>Le recomendamos no enviarnos información confidencial ni documentos sensibles antes de que confirmemos que podemos atender su asunto. Primero debemos verificar que no exista un conflicto de interés. Los datos personales que nos proporcione se tratan conforme a nuestro aviso de privacidad.</p>
+<h3>4. Propiedad intelectual</h3>
+<p>La denominación BlackRidge Legal, su logotipo, los textos, el diseño y los demás elementos del sitio pertenecen a la firma o a terceros que autorizaron su uso. Puede consultarlos e imprimirlos para uso personal. Cualquier otro uso, en especial la reproducción con fines comerciales, requiere autorización previa y por escrito de la firma. Créditos de imágenes: la fotografía de portada es «Matterhorn from Domhütte», de chil / Camptocamp.org, con edición de Zacharie Grossen, tomada de Wikimedia Commons bajo licencia CC BY-SA 3.0 y convertida a blanco y negro; el mapa de ubicación es © colaboradores de OpenStreetMap.</p>
+<h3>5. Uso correcto del sitio</h3>
+<p>Usted se compromete a usar el sitio de forma lícita, sin dañar su funcionamiento, sin intentar acceder a áreas restringidas y sin suplantar a la firma ni a sus integrantes.</p>
+<h3>6. Enlaces a sitios de terceros</h3>
+<p>El sitio puede incluir enlaces a páginas de terceros, que se ofrecen como referencia. La firma no controla esos sitios ni responde por su contenido o por sus prácticas de privacidad.</p>
+<h3>7. Disponibilidad y cambios</h3>
+<p>Procuramos que el sitio esté disponible y actualizado, pero puede tener interrupciones o contener información que haya cambiado. La firma puede modificar el sitio y estos términos en cualquier momento; la versión vigente es la publicada aquí.</p>
+<h3>8. Avisos de suplantación</h3>
+<p>La firma solo se comunica desde cuentas de correo con dominio blackridgelegal.com y solo recibe pagos en cuentas a nombre de BlackRidge Legal, S.C. Si recibe un mensaje sospechoso a nombre de la firma, le agradeceremos reportarlo a contacto@blackridgelegal.com.</p>
+<h3>9. Ley aplicable y jurisdicción</h3>
+<p>Estos términos se rigen por las leyes de los Estados Unidos Mexicanos. Para cualquier controversia sobre el uso del sitio, las partes se someten a los tribunales competentes de Torreón, Coahuila de Zaragoza.</p>
+<h3>10. Contacto</h3>
+<p>BlackRidge Legal, S.C., Calzada Prolongación Colón 29 Norte, Colonia Ampliación Los Ángeles, C.P. 27148, Torreón, Coahuila de Zaragoza, México. Correo: contacto@blackridgelegal.com. Teléfono: (871) 519 1000.</p>
+</article>
+</dialog>
+
+<dialog class="legal" id="politica-de-cookies" aria-labelledby="t-cookies">
+<form method="dialog" class="lclose"><button aria-label="Cerrar">Cerrar ✕</button></form>
+<article>
+<p class="eyebrow">Avisos y políticas</p>
+<h2 id="t-cookies">Política de cookies</h2>
+<p class="upd">Última actualización: diciembre de 2026</p>
+<h3>1. Qué son las cookies</h3>
+<p>Son pequeños archivos que un sitio web guarda en su navegador para recordar información sobre su visita.</p>
+<h3>2. Cookies en este sitio</h3>
+<p>Este sitio no instala cookies propias, de publicidad ni de seguimiento, y no utiliza herramientas de analítica que identifiquen a sus visitantes.</p>
+<h3>3. Servicios de terceros</h3>
+<p>Las tipografías del sitio se cargan desde Google Fonts. Para entregarlas, su navegador se conecta a servidores de Google, que reciben datos técnicos de la conexión, como su dirección IP. El tratamiento de esos datos se rige por la política de privacidad de Google.</p>
+<h3>4. Cambios</h3>
+<p>Si en el futuro incorporamos cookies o herramientas de medición, actualizaremos esta política antes de activarlas y, cuando corresponda, le pediremos su consentimiento.</p>
+<h3>5. Cómo controlar las cookies</h3>
+<p>Usted puede bloquear o eliminar las cookies desde la configuración de su navegador. Este sitio funciona con normalidad aunque las bloquee.</p>
+</article>
+</dialog>
+
+<dialog class="legal" id="integridad-y-anticorrupcion" aria-labelledby="t-integridad">
+<form method="dialog" class="lclose"><button aria-label="Cerrar">Cerrar ✕</button></form>
+<article>
+<p class="eyebrow">Avisos y políticas</p>
+<h2 id="t-integridad">Política de integridad y anticorrupción</h2>
+<p class="upd">Última actualización: diciembre de 2026</p>
+<h3>1. Compromiso</h3>
+<p>BlackRidge Legal, S.C. ejerce con cero tolerancia a la corrupción. Esta política obliga a socios, abogados, colaboradores, abogados asociados, corresponsales, peritos y a cualquier tercero que actúe por cuenta de la firma.</p>
+<h3>2. Conductas prohibidas</h3>
+<ul>
+<li>Ofrecer, prometer, entregar, solicitar o aceptar sobornos, dádivas o ventajas indebidas, de forma directa o por medio de terceros.</li>
+<li>Realizar pagos de facilitación para agilizar trámites o resoluciones.</li>
+<li>Usar influencias indebidas o información privilegiada para obtener un resultado.</li>
+<li>Participar en la simulación de actos, la alteración de documentos o la obstrucción de investigaciones.</li>
+<li>Coludirse con otros participantes en licitaciones y procedimientos de contratación pública.</li>
+</ul>
+<h3>3. Trato con autoridades y servidores públicos</h3>
+<p>Las gestiones de relaciones gubernamentales se realizan por los cauces institucionales, con interlocutores identificados y con registro interno de reuniones, comunicaciones y acuerdos. La firma no ofrece ni garantiza resultados que dependan de la decisión de una autoridad.</p>
+<h3>4. Regalos, atenciones y aportaciones</h3>
+<p>La firma no entrega regalos, viajes ni atenciones a servidores públicos. Con particulares solo se aceptan u ofrecen cortesías de valor simbólico que no comprometan la independencia de criterio. La firma no realiza aportaciones a partidos políticos ni a campañas.</p>
+<h3>5. Conflictos de interés</h3>
+<p>Antes de aceptar un asunto verificamos que no exista conflicto con otros clientes ni con intereses de la firma o de sus integrantes. Cuando el conflicto no puede resolverse con el consentimiento informado de los involucrados y medidas de separación de la información, declinamos el encargo.</p>
+<h3>6. Conocimiento del cliente y prevención de operaciones ilícitas</h3>
+<p>Identificamos a nuestros clientes y, tratándose de personas morales, a sus beneficiarios controladores, y evaluamos el origen y la finalidad de las operaciones en las que intervenimos. La firma no presta servicios para ocultar el origen de recursos, simular operaciones o evadir obligaciones legales, y cumple las obligaciones de prevención de operaciones con recursos de procedencia ilícita que le resulten aplicables.</p>
+<h3>7. Terceros que actúan por la firma</h3>
+<p>Los abogados asociados, corresponsales, peritos y proveedores se seleccionan con criterios de capacidad e integridad, se contratan por escrito y asumen el compromiso de cumplir esta política.</p>
+<h3>8. Registros y pagos</h3>
+<p>Todos los ingresos y gastos de la firma se documentan y se registran en su contabilidad. No se realizan pagos sin soporte ni a cuentas de personas distintas de quien prestó el servicio.</p>
+<h3>9. Canal ético</h3>
+<p>Cualquier persona puede reportar, de buena fe, una conducta contraria a esta política al correo contacto@blackridgelegal.com, con el asunto «Canal ético». Los reportes se tratan con confidencialidad, pueden presentarse de forma anónima y no dan lugar a represalias contra quien los presenta.</p>
+<h3>10. Consecuencias</h3>
+<p>El incumplimiento de esta política puede dar lugar a medidas disciplinarias, a la terminación de la relación con la firma y, en su caso, a la denuncia ante las autoridades competentes.</p>
+</article>
+</dialog>
+
+<dialog class="legal" id="politica-comercial" aria-labelledby="t-comercial">
+<form method="dialog" class="lclose"><button aria-label="Cerrar">Cerrar ✕</button></form>
+<article>
+<p class="eyebrow">Avisos y políticas</p>
+<h2 id="t-comercial">Política comercial</h2>
+<p class="upd">Última actualización: diciembre de 2026</p>
+<h3>1. Primer contacto y diagnóstico</h3>
+<p>Todo asunto inicia con una entrevista para conocer al cliente, su necesidad y sus riesgos. Antes de aceptar el encargo verificamos la identidad del cliente y que no exista conflicto de interés.</p>
+<h3>2. Propuesta por escrito</h3>
+<p>Presentamos una propuesta de servicios que precisa el alcance del trabajo, el equipo responsable, los honorarios, los gastos previsibles y el calendario. La propuesta indica su vigencia.</p>
+<h3>3. Contratación</h3>
+<p>La relación profesional se formaliza con un contrato de prestación de servicios profesionales o una carta de aceptación firmada. La firma no inicia gestiones sin esa formalización, salvo urgencia justificada y aceptada por escrito.</p>
+<h3>4. Honorarios</h3>
+<p>Según la naturaleza del asunto, los honorarios pueden pactarse como iguala mensual, cuota fija por asunto o por etapa, tarifa por hora o, cuando el asunto lo permite, un componente sujeto a resultado. En todos los casos se acuerdan por escrito antes de iniciar. Los impuestos se desglosan conforme a la ley.</p>
+<h3>5. Gastos</h3>
+<p>Los derechos, publicaciones, honorarios notariales y periciales, traslados y demás gastos del asunto son independientes de los honorarios. Se informan con anticipación, se comprueban y, cuando son relevantes, requieren autorización previa del cliente.</p>
+<h3>6. Facturación y pagos</h3>
+<p>Emitimos comprobante fiscal por cada pago. Los pagos se realizan únicamente a cuentas bancarias a nombre de BlackRidge Legal, S.C. Ningún integrante de la firma está autorizado para recibir pagos a título personal.</p>
+<h3>7. Resultados</h3>
+<p>La firma se obliga a actuar con diligencia, técnica y lealtad. No garantiza el sentido de las resoluciones de tribunales o autoridades, y ningún integrante está autorizado para prometerlo.</p>
+<h3>8. Comunicación con el cliente</h3>
+<p>Cada asunto tiene un responsable identificado, que informa de los avances con la periodicidad pactada y cada vez que ocurre un hecho relevante.</p>
+<h3>9. Abogados asociados y corresponsales</h3>
+<p>Cuando un asunto requiere la intervención de un abogado asociado, corresponsal o perito, se lo informamos previamente al cliente, junto con las condiciones de su participación.</p>
+<h3>10. Confidencialidad</h3>
+<p>La información del cliente está protegida por el secreto profesional y por nuestro aviso de privacidad. No difundimos el nombre de nuestros clientes ni sus asuntos sin su autorización expresa.</p>
+<h3>11. Terminación</h3>
+<p>El cliente puede dar por terminado el encargo en cualquier momento, cubriendo los honorarios y gastos devengados. La firma puede renunciar al asunto por causa justificada, cuidando que el cliente no quede en estado de indefensión, y entrega el expediente conforme a lo pactado.</p>
+<h3>12. Servicios con regulación especial</h3>
+<p>En BlackRidge Risk Protection la firma presta consultoría y defensa jurídica. La contratación de seguros y fianzas se realiza con agentes e instituciones autorizados.</p>
+</article>
+</dialog>
+
+
+<script>
+// Abre la división de servicios o el aviso que indica el enlace (#nombre).
+function abrirDestino(){
+  var el=document.getElementById(location.hash.slice(1));
+  if(!el)return;
+  if(el.tagName==='DETAILS'){el.open=true;el.scrollIntoView();}
+  if(el.tagName==='DIALOG'&&!el.open){el.showModal();el.scrollTop=0;}
+}
+document.querySelectorAll('dialog.legal').forEach(function(d){
+  d.addEventListener('close',function(){try{history.replaceState(null,'',location.pathname+location.search);}catch(e){location.hash='';}});
+  d.addEventListener('click',function(e){if(e.target===d)d.close();});
+});
+addEventListener('hashchange',abrirDestino);abrirDestino();
+
+// Carrusel de portada: avanza solo cada 7 segundos; se detiene al pasar el cursor, al enfocarlo o con «Pausar».
+(function(){
+  var box=document.getElementById('slides'),sl=[].slice.call(box.children),dots=document.getElementById('dots'),pausa=document.getElementById('pausa');
+  var i=0,timer=null,manual=false,quieto=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  sl.forEach(function(s,k){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Ir a la lámina '+(k+1));b.addEventListener('click',function(){ir(k);});dots.appendChild(b);});
+  function marca(){sl.forEach(function(s,k){s.classList.toggle('on',k===i);dots.children[k].setAttribute('aria-current',k===i);});}
+  function ir(k){i=(k+sl.length)%sl.length;box.scrollTo({left:i*box.clientWidth,behavior:quieto?'auto':'smooth'});marca();}
+  box.addEventListener('scroll',function(){var k=Math.round(box.scrollLeft/box.clientWidth);if(k!==i){i=k;marca();}});
+  function sigue(){para();if(!manual&&!quieto)timer=setInterval(function(){ir(i+1);},7000);}
+  function para(){clearInterval(timer);timer=null;}
+  document.getElementById('prev').addEventListener('click',function(){ir(i-1);});
+  document.getElementById('next').addEventListener('click',function(){ir(i+1);});
+  var hero=document.getElementById('inicio');
+  hero.addEventListener('keydown',function(e){if(e.key==='ArrowRight')ir(i+1);if(e.key==='ArrowLeft')ir(i-1);});
+  hero.addEventListener('pointerenter',para);hero.addEventListener('pointerleave',sigue);
+  hero.addEventListener('focusin',para);hero.addEventListener('focusout',sigue);
+  pausa.addEventListener('click',function(){manual=!manual;pausa.setAttribute('aria-pressed',manual);pausa.textContent=manual?'Reanudar':'Pausar';manual?para():sigue();});
+  if(quieto)pausa.hidden=true;
+  addEventListener('resize',function(){box.scrollTo({left:i*box.clientWidth});});
+  marca();sigue();
+})();
+
+// Menú en pantallas angostas.
+var burger=document.querySelector('.burger'),menu=document.getElementById('menu');
+burger.addEventListener('click',function(){var o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o);});
+menu.addEventListener('click',function(e){if(e.target.tagName==='A'){menu.classList.remove('open');burger.setAttribute('aria-expanded','false');}});
+
+// Boletín: envía la suscripción al registro de formularios del alojamiento (Netlify Forms).
+document.getElementById('form-boletin').addEventListener('submit',function(e){
+  e.preventDefault();
+  var m=document.getElementById('bol-msg'),f=e.target,b=f.querySelector('button[type=submit]');
+  if(!f.nombre.value.trim()||!f.correo.validity.valid||!f.correo.value){m.textContent='Escriba su nombre y un correo electrónico válido.';return;}
+  if(!f.acepto.checked){m.textContent='Para suscribirle necesitamos que acepte recibir el boletín.';return;}
+  b.disabled=true;m.textContent='Enviando…';
+  fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()})
+    .then(function(r){if(!r.ok)throw new Error(r.status);f.reset();m.textContent='Gracias. Su suscripción al boletín quedó registrada.';})
+    .catch(function(){m.textContent='No pudimos registrar su suscripción. Escríbanos a contacto@blackridgelegal.com.';})
+    .then(function(){b.disabled=false;});
+});
+
+// Radar Financiero MX: lee las entregas de radar.json y muestra las ocho más recientes.
+(function(){
+  var box=document.getElementById('radar-list');if(!box||!window.fetch)return;
+  var meses=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+  function fecha(f){var p=String(f).split('-');return p.length===3?(parseInt(p[2],10)+' de '+meses[parseInt(p[1],10)-1]+' de '+p[0]):String(f);}
+  fetch('radar.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
+    if(!Array.isArray(d)||!d.length)return;
+    d.sort(function(a,b){return String(b.fecha).localeCompare(String(a.fecha));});
+    box.textContent='';
+    d.slice(0,8).forEach(function(e,i){
+      var it=document.createElement('details');it.className='radar-item';if(i===0)it.open=true;
+      var su=document.createElement('summary');
+      var da=document.createElement('span');da.className='radar-date';da.textContent=fecha(e.fecha);
+      var ti=document.createElement('span');ti.className='radar-title';ti.textContent=e.titulo||'Radar Financiero MX';
+      su.appendChild(da);su.appendChild(ti);it.appendChild(su);
+      var bo=document.createElement('div');bo.className='radar-body';
+      String(e.texto||'').split(/\n\s*\n/).forEach(function(t){if(!t.trim())return;var p=document.createElement('p');p.textContent=t.trim();bo.appendChild(p);});
+      it.appendChild(bo);box.appendChild(it);
+    });
+  }).catch(function(){});
+})();
+</script>
+
+</body>
+</html>
