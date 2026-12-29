@@ -475,7 +475,7 @@ nav a.lang:hover{border-color:var(--accent)}
         <p class="eyebrow">Radar Financiero MX</p>
         <h2 class="h2">The economy, the markets and the legal agenda, every day.</h2>
       </div>
-      <p class="txt">Daily analysis by Rodrigo Hernández Román for business decision-makers. Published Monday to Friday, in Spanish. General information only; it does not constitute legal, tax or investment advice.</p>
+      <p class="txt">Daily analysis by Rodrigo Hernández Román for business decision-makers. Published Monday to Friday. General information only; it does not constitute legal, tax or investment advice.</p>
     </div>
     <div id="radar-list" class="radar-list" aria-live="polite"><p class="radar-empty">Radar issues will be published here from Monday to Friday.</p></div>
   </div>
@@ -790,14 +790,14 @@ document.getElementById('form-boletin').addEventListener('submit',function(e){
   var box=document.getElementById('radar-list');if(!box||!window.fetch)return;
   var meses=['January','February','March','April','May','June','July','August','September','October','November','December'];
   function fecha(f){var p=String(f).split('-');return p.length===3?(meses[parseInt(p[1],10)-1]+' '+parseInt(p[2],10)+', '+p[0]):String(f);}
-  fetch('/radar.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
+  fetch('/radar-en.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
     if(!Array.isArray(d)||!d.length)return;
     d.sort(function(a,b){return String(b.fecha).localeCompare(String(a.fecha));});
     box.textContent='';
     d.slice(0,8).forEach(function(e,i){
-      var it=document.createElement('details');it.className='radar-item';it.lang='es';if(i===0)it.open=true;
+      var it=document.createElement('details');it.className='radar-item';if(i===0)it.open=true;
       var su=document.createElement('summary');
-      var da=document.createElement('span');da.className='radar-date';da.lang='en';da.textContent=fecha(e.fecha);
+      var da=document.createElement('span');da.className='radar-date';da.textContent=fecha(e.fecha);
       var ti=document.createElement('span');ti.className='radar-title';ti.textContent=e.titulo||'Radar Financiero MX';
       su.appendChild(da);su.appendChild(ti);it.appendChild(su);
       var bo=document.createElement('div');bo.className='radar-body';
